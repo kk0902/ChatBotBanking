@@ -1,0 +1,8 @@
+[
+  { "id": 1, "description": "Amazon", "type": "debit", "amount": 1200, "date": "2026-08-20" },
+  { "id": 2, "description": "Salary", "type": "credit", "amount": 45000, "date": "2026-08-01" },
+  { "id": 3, "description": "Metro Travel", "type": "debit", "amount": 280, "date": "2026-08-18" },
+  { "id": 4, "description": "Fresh Mart", "type": "debit", "amount": 1650, "date": "2026-08-16" },
+  { "id": 5, "description": "Freelance Payment", "type": "credit", "amount": 7500, "date": "2026-08-12" },
+  { "id": 6, "description": "Electricity Bill", "type": "debit", "amount": 980, "date": "2026-08-10" }
+]
